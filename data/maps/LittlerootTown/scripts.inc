@@ -851,15 +851,16 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	return
 
 LittlerootTown_Text_OurNewHomeLetsGoInside:
-	.string "MOM: {PLAYER}, we're here, honey!\p"
-	.string "It must be tiring riding with our things\n"
-	.string "in the moving truck.\p"
+	.string "MOM: {PLAYER}, i hate your fucking guts!\p"
+	.string "and your girlfriend was kidnapped\n"
+	.string "i like putting you in the moving truck.\p"
 	.string "Well, this is LITTLEROOT TOWN.\p"
 	.string "How do you like it?\n"
-	.string "This is our new home!\p"
+	.string "i dont care\p"
 	.string "It has a quaint feel, but it seems to be\n"
 	.string "an easy place to live, don't you think?\p"
-	.string "And, you get your own room, {PLAYER}!\n"
+	.string "And, you get your own room, \n"
+	.string "though thats undeservant {PLAYER}!\n"
 	.string "Let's go inside.$"
 
 LittlerootTown_Text_WaitPlayer:
@@ -899,7 +900,7 @@ LittlerootTown_Text_ComeHomeIfAnythingHappens:
 	.string "Go on, go get them, honey!$"
 
 LittlerootTown_Text_CanUsePCToStoreItems:
-	.string "If you use a PC, you can store items\n"
+	.string "i watch beeeep\n"
 	.string "and POKéMON.\p"
 	.string "The power of science is staggering!$"
 
